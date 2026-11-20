@@ -6,7 +6,7 @@ be omitted from the link. (The mulle-sde mark `all-load` will do this for you).
 
 ### Add as an individual component
 
-Use [mulle-sde](//github.com/mulle-sde) to add {{ project.name }} to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add {{ project.name }} to your project:
 
 
 ``` sh
