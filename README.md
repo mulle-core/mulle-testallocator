@@ -129,7 +129,7 @@ be omitted from the link. (The mulle-sde mark `all-load` will do this for you).
 
 ### Add as an individual component
 
-Use [mulle-sde](//github.com/mulle-sde) to add mulle-testallocator to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add mulle-testallocator to your project:
 
 
 ``` sh
@@ -151,14 +151,14 @@ Add `-isystem src/mulle-core` to your `CFLAGS` and compile all the sources that 
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install mulle-testallocator and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install mulle-testallocator and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
    https://github.com/mulle-core/mulle-testallocator/archive/latest.tar.gz
 ```
 
-### Legacy Installation
+### Manual Installation
 
 #### Requirements
 
@@ -174,7 +174,6 @@ Or if you really want to do it exhaustively:
 | Requirements                                 | Description
 |----------------------------------------------|-----------------------
 | [mulle-allocator](https://github.com/mulle-c/mulle-allocator)             | 🔄 Flexible C memory allocation scheme
-| [mulle-dlfcn](https://github.com/mulle-core/mulle-dlfcn)             | ♿️ Shared library helper
 | [mulle-thread](https://github.com/mulle-concurrent/mulle-thread)             | 🔠 Cross-platform thread/mutex/tss/atomic operations in C
 | [mulle-atinit](https://github.com/mulle-core/mulle-atinit)             | 🤱🏼 Compatibility library for deterministic initializers
 | [mulle-atexit](https://github.com/mulle-core/mulle-atexit)             | 👼 Compatibility library to fix atexit

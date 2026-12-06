@@ -45,6 +45,21 @@
 #include <mulle-thread/mulle-thread.h>   // mulle-thread
 
 // To remove the following dependency (headers and library) completely:
+//   `mulle-sde dependency remove mulle-stacktrace`
+// (Use 8FDA4226-E7FF-4BC2-818E-9245794F64B7 instead of mulle-stacktrace, if there are duplicate entries)
+//
+// You can tweak the following #include with these commands:
+//    remove #include: `mulle-sde dependency mark mulle-stacktrace no-header`
+//    rename              : `mulle-sde dependency|library set mulle-stacktrace include whatever.h`
+//    reorder             : `mulle-sde dependency move mulle-stacktrace <up|down>`
+//    toggle objc         : `mulle-sde dependency mark mulle-stacktrace [no-]import`
+//    toggle public       : `mulle-sde dependency mark mulle-stacktrace [no-]public`
+//    toggle optional     : `mulle-sde dependency mark mulle-stacktrace [no-]require`
+//    remove for platform : `mulle-sde dependency mark mulle-stacktrace no-platform-<uname>`
+//        (use `mulle-sourcetree-to-c --unames` to list known values)
+#include <mulle-stacktrace/mulle-stacktrace.h>   // mulle-stacktrace
+
+// To remove the following dependency (headers and library) completely:
 //   `mulle-sde dependency remove mulle-atinit`
 // (Use 46AB981C-7796-414D-8B52-984F69957F6F instead of mulle-atinit, if there are duplicate entries)
 //
@@ -73,20 +88,5 @@
 //    remove for platform : `mulle-sde dependency mark mulle-atexit no-platform-<uname>`
 //        (use `mulle-sourcetree-to-c --unames` to list known values)
 #include <mulle-atexit/mulle-atexit.h>   // mulle-atexit
-
-// To remove the following dependency (headers and library) completely:
-//   `mulle-sde dependency remove mulle-stacktrace`
-// (Use 8FDA4226-E7FF-4BC2-818E-9245794F64B7 instead of mulle-stacktrace, if there are duplicate entries)
-//
-// You can tweak the following #include with these commands:
-//    remove #include: `mulle-sde dependency mark mulle-stacktrace no-header`
-//    rename              : `mulle-sde dependency|library set mulle-stacktrace include whatever.h`
-//    reorder             : `mulle-sde dependency move mulle-stacktrace <up|down>`
-//    toggle objc         : `mulle-sde dependency mark mulle-stacktrace [no-]import`
-//    toggle public       : `mulle-sde dependency mark mulle-stacktrace [no-]public`
-//    toggle optional     : `mulle-sde dependency mark mulle-stacktrace [no-]require`
-//    remove for platform : `mulle-sde dependency mark mulle-stacktrace no-platform-<uname>`
-//        (use `mulle-sourcetree-to-c --unames` to list known values)
-#include <mulle-stacktrace/mulle-stacktrace.h>   // mulle-stacktrace
 
 #endif
