@@ -305,4 +305,3 @@ Direct `mulle-sde` dependencies (from `.mulle/etc/sourcetree/config` and `clib.j
 - `mulle-atinit` — deterministic initializer registration
 - `mulle-atexit` — atexit registration for the leak report
 - `mulle-stacktrace` — backtrace capture/formatting for tracing
-- `mulle-dlfcn` — dynamic symbol lookup (`mulle_dlsym_exe`) for optional runtime resolution

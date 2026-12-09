@@ -1,3 +1,20 @@
+### 6.2.2
+
+
+* mulle-testallocator no longer depends on mulle-dlfcn, removing its
+  version checks and dynamic symbol resolution requirement
+* version bumped to 6.2.2
+
+
+* Drop the mulle-dlfcn requirement from the documented dependencies
+* Point mulle-sde links to https://mulle-sde.github.io/
+* Rename the "Legacy Installation" section to "Manual Installation"
+* Regenerate the dependency overview diagram without mulle-dlfcn
+
+
+* point mulle-sde references to the new https://mulle-sde.github.io/ site
+* rename the "Legacy Installation" section to "Manual Installation"
+
 ### 6.2.1
 
 
