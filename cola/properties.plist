@@ -30,6 +30,14 @@
          user="mulle-concurrent";
       },
       {
+         description="👣 Stracktrace support for various OS";
+         domain="github";
+         name="mulle-stacktrace";
+         repo="mulle-stacktrace";
+         url="https://github.com/mulle-core/mulle-stacktrace";
+         user="mulle-core";
+      },
+      {
          description="🤱🏼 Compatibility library for deterministic initializers";
          domain="github";
          name="mulle-atinit";
@@ -43,14 +51,6 @@
          name="mulle-atexit";
          repo="mulle-atexit";
          url="https://github.com/mulle-core/mulle-atexit";
-         user="mulle-core";
-      },
-      {
-         description="👣 Stracktrace support for various OS";
-         domain="github";
-         name="mulle-stacktrace";
-         repo="mulle-stacktrace";
-         url="https://github.com/mulle-core/mulle-stacktrace";
          user="mulle-core";
       }
    );

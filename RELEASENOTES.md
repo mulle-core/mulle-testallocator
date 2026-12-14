@@ -1,6 +1,10 @@
 ### 6.2.2
 
 
+
+
+
+
 * mulle-testallocator no longer depends on mulle-dlfcn, removing its
   version checks and dynamic symbol resolution requirement
 * version bumped to 6.2.2
